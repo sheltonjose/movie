@@ -10,7 +10,7 @@ function filterVideos(videos, searchText){
 
 function SearchVideoList({videos}){
 
-    const [searchText, setSearchText] = useState('Geografia');
+    const [searchText, setSearchText] = useState();
     const foundVideos = filterVideos(videos, searchText)
 
     return(
@@ -19,7 +19,7 @@ function SearchVideoList({videos}){
 
         <VideoList 
             videos={foundVideos}
-            emptyHeading={`Sem vídeos sobre "${searchText}"`}
+           // emptyHeading={`Sem vídeos sobre "${searchText}"`}
             />
         </section>
     );
